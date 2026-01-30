@@ -5,9 +5,9 @@ Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz
 
 PROCEDIMENTO:
 - Imposto un ciclo for e inizializzo la variabile i
-- imposto un if all'interno del ciclo per i multipli di 3 e stampo a video
-- imposto un else if all'interno del ciclo per i multipli di 5 e stampo a viedo
-- imposto un else if all'interno del ciclo per i numeri che siano SIA multipli di 3 SIA multipli di 5 e stampo a video
+- imposto un if all'interno del ciclo per i numeri che siano SIA multipli di 3 SIA multipli di 5 e stampo a video ("FizzBuzz")
+- imposto un else if all'interno del ciclo per i multipli di 3 e stampo a video ("Fizz")
+- imposto un else if all'interno del ciclo per i multipli di 5 e stampo a video("Buzz")
 */
 
 for(let i = 0; i <= 100; i++){
